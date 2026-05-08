@@ -174,6 +174,12 @@ go vet ./...
 
 代码风格参考 [README_CODING_STANDARDS.md](README_CODING_STANDARDS.md)。协作流程和 commit message 约定参考 [README_GITFLOW.md](README_GITFLOW.md)。
 
+## Give a star! ⭐
+
+如果您觉得这个项目有趣，或者对您有帮助，请给个 star 吧！
+
+If you think this project is interesting, or helpful to you, please give a star!
+
 ## License
 
 本项目基于 [Apache License 2.0](LICENSE) 开源。
